@@ -1,6 +1,6 @@
-#📊 Customer Shopping Behavior Analysis
+# 📊 Customer Shopping Behavior Analysis
 
-##Project Overview
+## Project Overview
 
 This project demonstrates an end-to-end data analytics pipeline designed to transform raw consumer data into actionable business intelligence. By integrating Python for ETL, PostgreSQL for relational modeling, and Power BI for visualization, the analysis identifies the key drivers of revenue and segments the customer base into high-value archetypes.
 
