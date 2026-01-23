@@ -23,7 +23,11 @@ Segment | Characteristic | Action Plan
 ## 📊 Exploratory Data Analysis (EDA) Highlights
 The following factors were found to be most critical in understanding shopping behavior:
 
-FeatureInsightRecommendationAge GroupingBinning revealed that "Seniors" and "Middle-aged" groups represent the most stable revenue streams.Align inventory levels to cater to the style preferences of these older demographics.Review RatingThere is a high correlation between category-specific ratings and repeat purchase frequency.Prioritize quality control in categories with ratings below the 3.75 median.Subscription StatusSubscribed members show a higher overall lifetime value than non-subscribers.Implement a "first-purchase discount" specifically to drive new user sign-ups.
+FeatureInsightRecommendation
+| :--- | :--- | :--- |
+Age Grouping | Binning revealed that "Seniors" and "Middle-aged" groups represent the most stable revenue streams. | Align inventory levels to cater to the style preferences of these older demographics.
+Review Rating | There is a high correlation between category-specific ratings and repeat purchase frequency. | Prioritize quality control in categories with ratings below the 3.75 median.
+Subscription Status | Subscribed members show a higher overall lifetime value than non-subscribers. | Implement a "first-purchase discount" specifically to drive new user sign-ups.
 
 ## 🤖 Data Engineering & Database Integration
 ### 1. The ETL Pipeline (Python)
@@ -34,4 +38,9 @@ FeatureInsightRecommendationAge GroupingBinning revealed that "Seniors" and "Mid
 
 ## 💻 Repository Contents
 
-FileDescriptionCustomer_behavior.ipynbThe primary Jupyter Notebook containing data cleaning (ETL), EDA, and statistical binning.customer_behavior_SQL_queries.sqlThe SQL script used to perform relational analysis and extract key KPIs from PostgreSQL.Customer_behavior_dashboard.pbixThe interactive Power BI dashboard featuring customer segmentation and trend visuals.customer_shopping_behavior.csvThe raw dataset containing 3,900+ customer records.
+File | Description
+| :--- | :--- |
+Customer_behavior.ipynb | The primary Jupyter Notebook containing data cleaning (ETL), EDA, and statistical binning.
+customer_behavior_SQL_queries.sql | The SQL script used to perform relational analysis and extract key KPIs from PostgreSQL.
+Customer_behavior_dashboard.pbix | The interactive Power BI dashboard featuring customer segmentation and trend visuals.
+customer_shopping_behavior.csv | The raw dataset containing 3,900+ customer records.
