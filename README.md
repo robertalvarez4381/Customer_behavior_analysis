@@ -15,10 +15,10 @@ Using Quantile-Based Binning, we defined four distinct demographic segments to p
 
 Segment | Characteristic | Action Plan
 | :--- | :--- | :--- |
-Seniors | Highest consistent spend | Loyalty Focus: Implement "Preferred Member" rewards to maintain retention.
-Middle-aged | Most stable and predictable purchasing frequency. | Cross-Selling: Use personalized email campaigns to suggest complementary categories based on their "Anchor Category" purchases.
-Adults | Most likely to use discounts | Promotional Target: Focus seasonal discount campaigns on this high-volume group.
-Young Adults | High frequency / lower per-item spend | Volume Growth: Use "Bundle" discounts to increase Average Transaction Value (ATV).
+**Seniors** | Highest consistent spend | **Loyalty Focus:** Implement "Preferred Member" rewards to maintain retention.
+**Middle-aged** | Most stable and predictable purchasing frequency. | **Cross-Selling:** Use personalized email campaigns to suggest complementary categories based on their "Anchor Category" purchases.
+**Adults** | Most likely to use discounts | **Promotional Target:** Focus seasonal discount campaigns on this high-volume group.
+**Young Adults** | High frequency / lower per-item spend | **Volume Growth:** Use "Bundle" discounts to increase Average Transaction Value (ATV).
 
 ## 📊 Exploratory Data Analysis (EDA) Highlights
 The following factors were found to be most critical in understanding shopping behavior:
