@@ -4,11 +4,11 @@
 
 This project demonstrates an end-to-end data analytics pipeline designed to transform raw consumer data into actionable business intelligence. By integrating Python for ETL, PostgreSQL for relational modeling, and Power BI for visualization, the analysis identifies the key drivers of revenue and segments the customer base into high-value archetypes.
 
-## 🚀 Key Insights and Executive SummaryThe analysis of 3,900+ customer records revealed that revenue is driven by specific demographic clusters and purchasing habits:
-** 🧥 The Anchor Category: Clothing is the primary revenue driver, contributing $104,264 to total sales.
-** 📍 Regional Powerhouse: Montana emerged as the top-performing location by purchase frequency, indicating a highly loyal customer base.
-** 💳 Digital Preference: PayPal is the most utilized payment method, suggesting that digital wallet integration is critical for checkout conversion.
-** 📈 The Spending Core: The average transaction value across all segments is $59.76, providing a baseline for future upselling strategies.
+## 🚀 Key Insights and Executive Summary: The analysis of 3,900+ customer records revealed that revenue is driven by specific demographic clusters and purchasing habits:
+1. **🧥 The Anchor Category:** Clothing is the primary revenue driver, contributing $104,264 to total sales.
+2. **📍 Regional Powerhouse:** Montana emerged as the top-performing location by purchase frequency, indicating a highly loyal customer base.
+3. **💳 Digital Preference:** PayPal is the most utilized payment method, suggesting that digital wallet integration is critical for checkout conversion.
+4. **📈 The Spending Core:** The average transaction value across all segments is $59.76, providing a baseline for future upselling strategies.
 
 ### 🎯 Actionable Recommendation: Segmented Growth Plan
 Using Quantile-Based Binning, we defined four distinct demographic segments to prioritize marketing and inventory spend:
