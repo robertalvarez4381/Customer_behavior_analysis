@@ -13,7 +13,7 @@ This project demonstrates an end-to-end data analytics pipeline designed to tran
 ### 🎯 Actionable Recommendation: Segmented Growth Plan
 Using Quantile-Based Binning, we defined four distinct demographic segments to prioritize marketing and inventory spend:
 
-SegmentCharacteristicAction Plan
+Segment | Characteristic | Action Plan
 Seniors | Highest consistent spend | Loyalty Focus: Implement "Preferred Member" rewards to maintain retention.
 Middle-aged | Most stable and predictable purchasing frequency. | Cross-Selling: Use personalized email campaigns to suggest complementary categories based on their "Anchor Category" purchases.
 Adults | Most likely to use discounts | Promotional Target: Focus seasonal discount campaigns on this high-volume group.
