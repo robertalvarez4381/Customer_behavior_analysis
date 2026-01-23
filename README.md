@@ -23,7 +23,7 @@ Segment | Characteristic | Action Plan
 ## 📊 Exploratory Data Analysis (EDA) Highlights
 The following factors were found to be most critical in understanding shopping behavior:
 
-FeatureInsightRecommendation
+Feature | Insight | Recommendation
 | :--- | :--- | :--- |
 Age Grouping | Binning revealed that "Seniors" and "Middle-aged" groups represent the most stable revenue streams. | Align inventory levels to cater to the style preferences of these older demographics.
 Review Rating | There is a high correlation between category-specific ratings and repeat purchase frequency. | Prioritize quality control in categories with ratings below the 3.75 median.
