@@ -5,14 +5,18 @@
 This project demonstrates an end-to-end data analytics pipeline designed to transform raw consumer data into actionable business intelligence. By integrating Python for ETL, PostgreSQL for relational modeling, and Power BI for visualization, the analysis identifies the key drivers of revenue and segments the customer base into high-value archetypes.
 
 ## 🚀 Key Insights and Executive SummaryThe analysis of 3,900+ customer records revealed that revenue is driven by specific demographic clusters and purchasing habits:
-🧥 The Anchor Category: Clothing is the primary revenue driver, contributing $104,264 to total sales.
-📍 Regional Powerhouse: Montana emerged as the top-performing location by purchase frequency, indicating a highly loyal customer base.
-💳 Digital Preference: PayPal is the most utilized payment method, suggesting that digital wallet integration is critical for checkout conversion.
-📈 The Spending Core: The average transaction value across all segments is $59.76, providing a baseline for future upselling strategies.
+** 🧥 The Anchor Category: Clothing is the primary revenue driver, contributing $104,264 to total sales.
+** 📍 Regional Powerhouse: Montana emerged as the top-performing location by purchase frequency, indicating a highly loyal customer base.
+** 💳 Digital Preference: PayPal is the most utilized payment method, suggesting that digital wallet integration is critical for checkout conversion.
+** 📈 The Spending Core: The average transaction value across all segments is $59.76, providing a baseline for future upselling strategies.
 
-### 🎯 Actionable Recommendation: Segmented Growth PlanUsing Quantile-Based Binning, we defined four distinct demographic segments to prioritize marketing and inventory spend:SegmentCharacteristicAction PlanSeniorsHighest consistent spendLoyalty Focus: Implement "Preferred Member" rewards to maintain retention.Young AdultsHigh frequency / lower per-item spendVolume Growth: Use "Bundle" discounts to increase Average Transaction Value (ATV).AdultsMost likely to use discountsPromotional Target: Focus seasonal discount campaigns on this high-volume group.
+### 🎯 Actionable Recommendation: Segmented Growth Plan
+Using Quantile-Based Binning, we defined four distinct demographic segments to prioritize marketing and inventory spend:
 
-## 📊 Exploratory Data Analysis (EDA) HighlightsThe following factors were found to be most critical in understanding shopping behavior:FeatureInsightRecommendationAge GroupingBinning revealed that "Seniors" and "Middle-aged" groups represent the most stable revenue streams.Align inventory levels to cater to the style preferences of these older demographics.Review RatingThere is a high correlation between category-specific ratings and repeat purchase frequency.Prioritize quality control in categories with ratings below the 3.75 median.Subscription StatusSubscribed members show a higher overall lifetime value than non-subscribers.Implement a "first-purchase discount" specifically to drive new user sign-ups.
+SegmentCharacteristicAction PlanSeniorsHighest consistent spendLoyalty Focus: Implement "Preferred Member" rewards to maintain retention.Young AdultsHigh frequency / lower per-item spendVolume Growth: Use "Bundle" discounts to increase Average Transaction Value (ATV).AdultsMost likely to use discountsPromotional Target: Focus seasonal discount campaigns on this high-volume group.
+
+## 📊 Exploratory Data Analysis (EDA) Highlights
+The following factors were found to be most critical in understanding shopping behavior:FeatureInsightRecommendationAge GroupingBinning revealed that "Seniors" and "Middle-aged" groups represent the most stable revenue streams.Align inventory levels to cater to the style preferences of these older demographics.Review RatingThere is a high correlation between category-specific ratings and repeat purchase frequency.Prioritize quality control in categories with ratings below the 3.75 median.Subscription StatusSubscribed members show a higher overall lifetime value than non-subscribers.Implement a "first-purchase discount" specifically to drive new user sign-ups.
 
 ## 🤖 Data Engineering & Database Integration
 ### 1. The ETL Pipeline (Python)
