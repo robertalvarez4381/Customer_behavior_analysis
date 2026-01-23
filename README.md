@@ -32,9 +32,11 @@ Subscription Status | Subscribed members show a higher overall lifetime value th
 ## 🤖 Data Engineering & Database Integration
 ### 1. The ETL Pipeline (Python)
    I utilized Pandas to perform rigorous data cleaning and feature engineering to ensure downstream accuracy:
-   Data Normalization: Standardized all column headers and handled null values using category-based medians.
-   Feature Engineering: Applied pd.qcut for Quantile-Based Binning of age groups to ensure statistically balanced segments.
-### 2. Relational Analytics (PostgreSQL)Processed data was migrated to a PostgreSQL environment for advanced querying:Complex Aggregations: Calculated total revenue by gender and identified customers who spent above average despite using discounts.Database Optimization: Structured the schema to allow for seamless integration with Power BI.
+   *Data Normalization: Standardized all column headers and handled null values using category-based medians.
+   *Feature Engineering: Applied pd.qcut for Quantile-Based Binning of age groups to ensure statistically balanced segments.
+### 2. Relational Analytics (PostgreSQL)Processed data was migrated to a PostgreSQL environment for advanced querying:
+   *Complex Aggregations: Calculated total revenue by gender and identified customers who spent above average despite using discounts.
+   *Database Optimization: Structured the schema to allow for seamless integration with Power BI.
 
 ## 💻 Repository Contents
 
