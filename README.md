@@ -13,7 +13,10 @@ This project demonstrates an end-to-end data analytics pipeline designed to tran
 ### 🎯 Actionable Recommendation: Segmented Growth Plan
 Using Quantile-Based Binning, we defined four distinct demographic segments to prioritize marketing and inventory spend:
 
-SegmentCharacteristicAction PlanSeniorsHighest consistent spendLoyalty Focus: Implement "Preferred Member" rewards to maintain retention.Young AdultsHigh frequency / lower per-item spendVolume Growth: Use "Bundle" discounts to increase Average Transaction Value (ATV).AdultsMost likely to use discountsPromotional Target: Focus seasonal discount campaigns on this high-volume group.
+SegmentCharacteristicAction Plan
+SeniorsHighest consistent spendLoyalty Focus: Implement "Preferred Member" rewards to maintain retention.
+Young AdultsHigh frequency / lower per-item spendVolume Growth: Use "Bundle" discounts to increase Average Transaction Value (ATV).
+AdultsMost likely to use discountsPromotional Target: Focus seasonal discount campaigns on this high-volume group.
 
 ## 📊 Exploratory Data Analysis (EDA) Highlights
 The following factors were found to be most critical in understanding shopping behavior:
